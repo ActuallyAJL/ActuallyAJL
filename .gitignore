@@ -1,0 +1,7 @@
+# README only, no code: nothing language-specific to ignore.
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
